@@ -8,7 +8,7 @@ const PORT = process.env.PORT || 6543;
 
 // Middleware
 app.use(cors({
-  origin: ['http://localhost:3000', 'https://your-production-domain.com'], // Add your production domain
+  origin: ['http://localhost:3000', 'https://familyinnovationgroup.com', 'https://www.familyinnovationgroup.com'], // Add your production domain
   credentials: true
 }));
 
