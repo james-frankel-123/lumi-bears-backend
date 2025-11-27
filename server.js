@@ -8,7 +8,7 @@ const PORT = process.env.PORT || 6543;
 
 // Middleware
 app.use(cors({
-  origin: ['http://localhost:3000', 'https://familyinnovationgroup.com', 'https://www.familyinnovationgroup.com'], // Add your production domain
+  origin: ['http://localhost:3000', 'https://familyinnovationgroup.com', 'https://www.familyinnovationgroup.com', 'https://lumibears.com', 'https://www.lumibears.com'], // Production domains
   credentials: true
 }));
 
@@ -22,7 +22,7 @@ app.use(express.json());
 app.get('/api/health', (req, res) => {
   res.json({ 
     status: 'ok', 
-    message: 'Calmi Backend Server is running',
+    message: 'Lumi Backend Server is running',
     timestamp: new Date().toISOString()
   });
 });
@@ -159,7 +159,7 @@ async function handleFailedPayment(paymentIntent) {
 
 // Start server
 app.listen(PORT, () => {
-  console.log(`🚀 Calmi Backend Server running on port ${PORT}`);
+  console.log(`🚀 Lumi Backend Server running on port ${PORT}`);
   console.log(`🔗 Health check: http://localhost:${PORT}/api/health`);
   console.log(`💳 Payment endpoint: http://localhost:${PORT}/api/create-payment-intent`);
 });
